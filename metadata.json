@@ -1,0 +1,6 @@
+{
+  "name": "Devil AI Assistant",
+  "description": "Multilingual Gemini Live voice-to-voice assistant (Arushi) with safe device control, WhatsApp intents, native Android bridge detection, and confirmed calling.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
