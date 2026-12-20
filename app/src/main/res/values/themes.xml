@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DevilAI" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">#0E0E10</item>
+        <item name="android:statusBarColor">#0E0E10</item>
+        <item name="android:navigationBarColor">#0E0E10</item>
+        <item name="colorPrimary">#E2583E</item>
+        <item name="colorAccent">#F07A62</item>
+    </style>
+</resources>
